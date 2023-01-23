@@ -6,11 +6,13 @@ PyPI: https://pypi.org/project/ILEE-CSK/
 
 Github: https://github.com/phylars/ILEE_CSK
 
+Documentation: https://github.com/phylars/ILEE_CSK/wiki
+
 ILEE-based cytoskeleton image analysis pipeline is now available on Google Colab, a user-friendly interface without requirement on coding knowledge:
 
 * (2D mode)  https://colab.research.google.com/github/phylars/ILEE_CSK/blob/ipynb/ILEE_2D_mode_(V1.0).ipynb
 * (3D CPU mode) https://colab.research.google.com/github/phylars/ILEE_CSK/blob/ipynb/ILEE_3D_mode_(V1.0).ipynb
-* (3D GPU mode) Google Colab currently not supported (actually, slower than CPU). Please use the library locally for Matlab empowered    3D GPU mode.
+* (3D GPU mode) Google Colab currently not supported (actually, slower than CPU). Please use the library locally for Matlab empowered 3D GPU mode.
 
 <br/>
 
