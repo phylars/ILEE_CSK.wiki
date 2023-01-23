@@ -7,6 +7,8 @@ PyPI: https://pypi.org/project/ILEE-CSK/
 Github: https://github.com/phylars/ILEE_CSK
 
 Documentation: https://github.com/phylars/ILEE_CSK/wiki
+* API https://github.com/phylars/ILEE_CSK/wiki/API#api
+* Tutorial https://github.com/phylars/ILEE_CSK/wiki/Tutorial
 
 ILEE-based cytoskeleton image analysis pipeline is now available on Google Colab, a user-friendly interface without requirement on coding knowledge:
 
