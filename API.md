@@ -21,6 +21,7 @@ Returns:
 K2: float, the estimated optimal K2 for the total batch of sample for comparison
 
 <br/>
+<br/>
 
 **analyze_document_2D (folder_path, obj_channel, k2, k1 = 2.5, pixel_size = 1, exclude_true_blank = False, include_nonstandarized_index = False):**
 
@@ -46,6 +47,7 @@ Returns:
 
 Pandas DataFrame, all cytoskeleton indices. It can be processed inside python IDE or export it as excel file. 
 
+<br/>
 <br/>
 
 **analyze_document_3D (folder_path, obj_channel, k1, k2, xy_unit, z_unit, pixel_size = 1, single_k1 = True, oversampling_for_bundle = False, use_GPU = False, g_thres_model = 'multilinear', include_nonstandarized_index = False):**
@@ -81,6 +83,7 @@ Returns
 Pandas DataFrame, all cytoskeleton indices. You can process it inside python IDE or export it as excel file.
 
 <br/>
+<br/>
 
 ------
 
@@ -103,6 +106,7 @@ Returns
 3D array, the image of your object channel extracted from TIFF-generated 4D array, <u>in z-x-y format</u>. 
 
 <br/>
+<br/>
 
 **ILEE_2d (img, k2, k1 = 2.5, pL_type = 'pL_8', gauss_dif = True):**
 
@@ -124,6 +128,7 @@ Returns
 
 float 2D array, the rendered 2D difference image. 
 
+<br/>
 <br/>
 
 **analyze_actin_2d_standard (img, img_dif, pixel_size = 1, exclude_true_blank = False):**
