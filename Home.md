@@ -18,7 +18,7 @@ ILEE-based cytoskeleton image analysis pipeline is now available on Google Colab
 
 <br/>
 
-# ILEE_CSK Introductioin
+# ILEE_CSK Introduction
 
 The eukaryotic cytoskeleton plays essential roles in cell signaling, trafficking, and motion. We aim to provide the best cytoskeleton segmentation-analysis algorithm and platform. 
 
