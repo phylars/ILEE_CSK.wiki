@@ -1,5 +1,8 @@
 # Update Log
 ## ILEE-CSK 0.2.0.1
+1. Fixing a bug that generates wrong file names in output excel.
+
+## ILEE-CSK 0.2.0.1
 1. Fixing a data type error occuring when using Python 3.10
 
 ## ILEE-CSK 0.2.0.0
