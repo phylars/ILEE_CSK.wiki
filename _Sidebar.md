@@ -1,4 +1,7 @@
 # Update Log
+##ILEE-CSK 0.3.2.0
+1. Fixing a bug due to scipy.sparse.linalg.cg function argument update. STRONGLY APPRECIATE that user [Neurarian](https://github.com/Neurarian) located the bug and provided the cured code. 
+
 ## ILEE-CSK 0.2.0.2
 1. Fixing a bug that generates wrong file names in output excel.
 
